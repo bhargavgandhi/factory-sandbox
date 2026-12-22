@@ -1,0 +1,15 @@
+{
+  "name": "factory-sandbox",
+  "private": true,
+  "type": "module",
+  "description": "Tiny practice repo for AI Software Factory evals. Not a real product.",
+  "scripts": {
+    "test": "node --test \"src/**/*.test.ts\"",
+    "types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^24.0.0"
+  },
+  "engines": { "node": ">=23.6" }
+}
