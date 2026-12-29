@@ -18,6 +18,12 @@ test('AC2: shows 25 December 2026 day first', () => {
   assert.equal(formatDate(new Date(Date.UTC(2026, 11, 25))), '25/12/2026');
 });
 
+test('AC1: shows a dash for an invalid date', () => {
+  for (const invalid of [new Date('not a date'), new Date(''), new Date(NaN)]) {
+    assert.equal(formatDate(invalid), '-');
+  }
+});
+
 test('AC1: pads a year below 1000 to four digits', () => {
   assert.equal(formatDate(new Date('0999-01-05T00:00:00Z')), '05/01/0999');
   assert.equal(formatDate(new Date('0099-12-25T00:00:00Z')), '25/12/0099');
