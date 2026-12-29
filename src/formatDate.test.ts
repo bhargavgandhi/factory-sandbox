@@ -23,3 +23,8 @@ test('AC1: pads a year below 1000 to four digits', () => {
   assert.equal(formatDate(new Date('0099-12-25T00:00:00Z')), '25/12/0099');
   assert.equal(formatDate(new Date('0000-01-01T00:00:00Z')), '01/01/0000');
 });
+
+test('AC2: leaves a year from 1000 upwards as it is', () => {
+  assert.equal(formatDate(new Date('1000-01-01T00:00:00Z')), '01/01/1000');
+  assert.equal(formatDate(new Date('2026-01-05T00:00:00Z')), '05/01/2026');
+});
