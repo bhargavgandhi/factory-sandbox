@@ -28,3 +28,7 @@ test('AC2: leaves a year from 1000 upwards as it is', () => {
   assert.equal(formatDate(new Date('1000-01-01T00:00:00Z')), '01/01/1000');
   assert.equal(formatDate(new Date('2026-01-05T00:00:00Z')), '05/01/2026');
 });
+
+test('AC3: leaves a negative year as it is', () => {
+  assert.equal(formatDate(new Date('-000005-01-05T00:00:00Z')), '05/01/-5');
+});
